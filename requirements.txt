@@ -1,0 +1,7 @@
+langchain
+langchain-tavily 
+python-dotenv
+langchain-google-genai
+langchain_tavily 
+langsmith
+streamlit

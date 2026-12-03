@@ -1,0 +1,24 @@
+[project]
+name = "real-time-research-agent"
+version = "0.1.0"
+description = "Python-based AI research agent powered by LangChain and Gemini, featuring real-time web search, live weather updates, and global timezone queries via CLI and Streamlit."
+readme = "README.md"
+authors = [
+    { name = "Aditya Sarode", email = "hello@adityasarode.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.4",
+    "langchain-tavily>=0.2.18",
+    "langsmith>=0.16.6",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+real-time-research-agent = "main:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
